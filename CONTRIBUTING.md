@@ -18,12 +18,19 @@ to *use* and safe to *contribute to*.
 ## Dev setup
 
 ```bash
-npm install
+npm ci
 npm run dev      # Vite dev server
 npm run build    # production build -> dist/
 ```
 
 Node 22+. No environment variables required.
+
+## Your first pull request
+
+1. Pick a [roadmap item](ROADMAP.md) or a [good first issue](https://github.com/JamesWeatherhead/CaseAttend/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). Check the current app and docs for work already done.
+2. For a small first contribution, follow the [learner walkthrough](docs/getting-started/first-case.md) on a phone. Report the first instruction you could not follow, the screen size and the exact button label you saw.
+3. Branch from current main. Keep the change focused. For documentation, check links and steps in a fresh browser. For code, run `npm run typecheck`, `npm test` and `npm run build`. For starter content also run `npm run starters:check`.
+4. Sign off your commit. Include the issue link, before and after behavior, checks run and any remaining limitations in the PR. Use only built-in examples in screenshots and crop out credentials and personal information.
 
 ## Branching and releases
 

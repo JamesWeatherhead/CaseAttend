@@ -11,18 +11,17 @@
   <a href="https://caseattend.com"><img src="https://img.shields.io/badge/Live-caseattend.com-2ea44f?style=flat-square" alt="Live at caseattend.com"></a>
 </p>
 
-<p align="center">
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19"></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 8"></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind-4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind 4"></a>
-  <a href="https://pages.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare-Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Pages"></a>
-</p>
+## CaseAttend
 
-<p align="center">
-  <b>Open-source, case-based visual tutoring for medical education, research, and product building.</b><br>
-  The tutor sees what the learner sees while an educator-defined Lesson Plan keeps the conversation focused.
-</p>
+Explore a medical image with a tutor that follows an educator’s lesson plan. Learners can point to a finding, zoom in and ask about the current view. Educators can write questions for different levels. Researchers can freeze the case and lesson for a study.
+
+**[Open the fundus lesson](https://caseattend.com/#case/fundus-normal)** · [Roadmap](ROADMAP.md) · [First contribution](CONTRIBUTING.md#your-first-pull-request)
+
+Try **Identify disc, macula, vessels** and trace a vessel back to the optic disc. Switch learner levels to compare the prompts. Reviewed starter answers work without an account or API key. Live follow-ups require OpenRouter. Use teaching material only and keep identifiable patient information out of the app.
+
+[![The live CaseAttend viewer with a retinal photograph and three starter questions for a medical student](docs/screenshots/fundus-tutor.png)](https://caseattend.com/#case/fundus-normal)
+
+*Retinal photograph by the [National Eye Institute, NIH](https://commons.wikimedia.org/wiki/File:Fundus_photograph-normal_retina_EDA06.JPG), public domain.*
 
 <p align="center">
   <a href="https://caseattend.com"><b>Live demo</b></a>
@@ -60,6 +59,12 @@ CaseAttend adds structure around that model:
 - **Start from material you already have:** drop one PDF or PowerPoint into Lesson Builder and review the editable draft it creates from selectable PDF text or PowerPoint slide text.
 - **Run education research:** freeze cases, lessons, model routing, capture rules, and structured outcomes with [Research Mode](docs/research/README.md).
 - **Build a product or service:** compose your own domains, artifacts, model adapter, and storage around [`@caseattend/core`](docs/sdk/README.md), with an optional accessible React tutor.
+
+## What you can verify
+
+The [starter index](src/data/builtinStarters.generated.ts) lists 33 cases with reviewed starters in this revision. Run `npm run starters:check` to compare it with the shipped lessons. The [starter tests](src/tests/builtinStarters.test.ts) check that the app only advertises matching, approved answers.
+
+The studies below explain the teaching approach. CaseAttend has yet to establish its own effect on learning outcomes.
 
 ## Why guided AI tutoring?
 
